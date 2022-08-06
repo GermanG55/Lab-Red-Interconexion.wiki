@@ -1,1 +1,1 @@
-> Lab 1 Red-Interconexión
+Lab 1 Red-Interconexión
