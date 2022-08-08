@@ -1,2 +1,1 @@
-# El problema
-consiste
+El problema consiste en como permitir que Jaimito Pérez y su familia logren navegar por la pagina de cisco.com, desde su casa, utilizando dispositivos dispositivos persónales como un portátil y un teléfono celular.
