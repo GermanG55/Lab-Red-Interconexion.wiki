@@ -1,1 +1,1 @@
-La dificultad que encontramos se presencio al conectar el Router
+La dificultad que encontramos se presencio al conectar el Router de la Casa con el Servidor de Cisco, esto sucedió ya que el DNS del Router Wireless era diferente al del servidor, cuando se modifico el DNS para que los datos coincidieran ya logramos solucionar el problema.
