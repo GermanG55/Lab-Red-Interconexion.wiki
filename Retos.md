@@ -1,0 +1,1 @@
+La dificultad que encontramos se presencio al conectar el Router
