@@ -1,5 +1,5 @@
 La topología en nuestro caso es mixta, dentro de la casa es una topología de estrella y globalmente es una topología de árbol
-![](https://ibb.co/xCzJJ56)
+![](https://i.postimg.cc/507SyxR1/toplogia.png)
 
 
  
