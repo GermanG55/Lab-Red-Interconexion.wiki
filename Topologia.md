@@ -1,1 +1,7 @@
 El problema consiste en como permitir que Jaimito Pérez y su familia logren navegar por la pagina de cisco.com, desde su casa, utilizando dispositivos dispositivos persónales como un portátil y un teléfono celular.
+
+En nuestra topología decidimos hacer uso de un diverso catalogo dispositivos de distintos miembros de la familia de Jaimito Pérez, entre ellos tenemos tres computadores de mesa dos teléfonos celulares una Tablet y una laptop, esto va a permitir conectar dispositivos de manera guiada y no guiada a la red.
+
+Iniciando por los dispositivos de manera guiada tenemos tres computadores de mesa los cuales serán conectados a través de un cable de cobre con el Router Inalámbrico, en el caso de los dispositivos que se conectan de manera no guiada, por parte portátil le instalamos el modulo WPC300N, y los demás dispositivos (teléfonos celulares y tablets) no necesitan ningún adaptador para conectarse a la red.
+
+ 
